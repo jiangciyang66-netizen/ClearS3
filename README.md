@@ -4,7 +4,9 @@
 
 专为 Xiaomi Watch S3 设计的极简数字表盘。黑底、大字、高对比度，没有不必要的装饰和复杂数据。
 
-![ClearS3 V24 亮屏与息屏预览](ClearS3_v24_preview.png)
+![ClearS3 V23 与 V24 息屏渲染对比](ClearS3_v24_preview.png)
+
+*V23 与 V24 AOD 构建渲染对比，示例数据，非实机截图。*
 
 ## 功能
 
@@ -26,7 +28,7 @@ V24 的自动双排版与口罩逻辑已完成结构验证，跨小时切换、�
 
 ## 构建
 
-需要 Python 3、Pillow、Java 21 及 Noto Sans CJK Regular 字体（可通过 `NOTO_CJK_FONT` 指定字体路径）。
+解压下方源码包，再进入解压目录。需要 Python 3、Pillow、Java 21 及 Noto Sans CJK Regular 字体（可通过 `NOTO_CJK_FONT` 指定字体路径）。
 
 ```sh
 python3 -m pip install -r requirements.txt
@@ -50,3 +52,4 @@ bash build.sh
 A minimalist, high-legibility digital watch face for Xiaomi Watch S3: oversized time, always-on display, battery indicator, weather and an experimental Plume-based mask reminder. Install the BIN via Gadgetbridge, with Breezy Weather for weather sync. Keep a stock face as a fallback. V24's conditional layouts and AQI indicator are experimental.
 
 If you find it useful, a star is appreciated!
+
