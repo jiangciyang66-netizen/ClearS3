@@ -10,7 +10,7 @@
 
 ### 一位小时 · 6:08
 
-![V24 一位小时，亮屏与息屏 AOD 对照](ClearS3_v24_preview.png)
+![V24 一位小时，亮屏与息屏 AOD 对照](https://github.com/jiangciyang66-netizen/ClearS3/raw/fbf2eb9e11c8fc6455598826e6696e8a765c9e4a/ClearS3_v24_preview.png)
 
 省去小时的前导零，三位数字整体居中。示例 Plume 80，口罩图标隐藏。
 
